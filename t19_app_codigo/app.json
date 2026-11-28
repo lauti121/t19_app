@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Agenda de Citas (T19)",
+    "slug": "agenda-citas-privacidad",
+    "version": "1.0.0",
+    "plugins": [["expo-secure-store", { "configureAndroidBackup": true }]],
+    "ios": { "config": { "usesNonExemptEncryption": false } }
+  }
+}
